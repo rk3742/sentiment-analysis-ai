@@ -8,7 +8,7 @@
 ![Vercel](https://img.shields.io/badge/Deployed-Vercel-black?style=flat-square&logo=vercel)
 
 ## 🌐 Live Demo
-[sentiflow-ai.vercel.app](https://sentiflow-ai.vercel.app)
+**[https://sentiment-analysis-ai-phi.vercel.app/]**
 
 ## 📌 About
 SentiFlow AI is a production-grade sentiment analysis web application that uses **Llama 3.3 70B** via **Groq API** to analyze text in real-time. It detects sentiment, emotions, key phrases, and provides an AI-generated summary.
